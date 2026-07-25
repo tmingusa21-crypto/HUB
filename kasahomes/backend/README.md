@@ -233,7 +233,7 @@ Contributions are welcome! Please fork the repository and submit pull requests.
 
 MIT License - See LICENSE file for details
 
-## 🆘 Support
+## 🎓 Support
 
 For support, email support@kasahomes.com or create an issue on GitHub.
 
