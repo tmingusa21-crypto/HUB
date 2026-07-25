@@ -323,7 +323,7 @@ app.post('/api/rentals', verifyToken, async (req, res) => {
 // Get Tenant's Rentals
 app.get('/api/rentals/tenant/:tenantId', verifyToken, async (req, res) => {
     try {
-        if (req.userId !== req.params.tenantId && req.userId !== req.params.tenantId) {
+        if (req.userId !== req.params.tenantId) {
             return res.status(403).json({ error: 'Not authorized' });
         }
 
